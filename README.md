@@ -70,6 +70,11 @@ Uncomment and fill in once real repositories exist:
 
 </div>
 
+<div align="center">
+
+<img src="https://gitshine.com/graph?username=borseharshal685-eng&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Contribution Graph" width="95%" />
+
+</div>
 ---
 
 ## 📫 Connect
