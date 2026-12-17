@@ -62,6 +62,20 @@ Uncomment and fill in once real repositories exist:
 
 [View Project](https://github.com/borseharshal685-eng/PowerBI-HR-Analytics-Dashboard)
 
+
+## 🛠️ Skills & Technologies
+
+**Programming:** Python, SQL
+
+**Data Analysis:** Microsoft Excel, Pandas, NumPy
+
+**Data Visualization:** Power BI
+
+**Tools:** Git, GitHub, VS Code
+
+**Core Skills:** Data Cleaning, Data Visualization, Data Analysis, Dashboard Development
+
+
 ## 📊 GitHub Stats
 
 <div align="center">
