@@ -58,9 +58,27 @@ Uncomment and fill in once real repositories exist:
 |---|---|---|
 | [Project name](repo-url) | One-line description | Python, Pandas |
 -->
-### 👥 HR Analytics Dashboard | Power BI
 
-[View Project](https://github.com/borseharshal685-eng/PowerBI-HR-Analytics-Dashboard)
+## 🚀 Featured Projects
+
+### 📊 1. HR Analytics Dashboard | Power BI
+
+- Developed an interactive HR Analytics Dashboard using Power BI.
+- Analyzed employee data and HR metrics.
+- Created visual reports to support data-driven decisions.
+
+🔗 [View Project](https://github.com/borseharshal685-eng/PowerBI-HR-Analytics-Dashboard)
+
+---
+
+### 🛒 2. Superstore Sales Dashboard | Power BI
+
+- Analyzed Superstore sales and profit data using Power BI.
+- Created interactive dashboards to track business performance.
+- Visualized sales trends, regional performance, and product categories.
+
+🔗 [View Project](https://github.com/borseharshal685-eng/PowerBI-Superstore-Sales-Dashboard)
+
 
 
 ## 🛠️ Skills & Technologies
