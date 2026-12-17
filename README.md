@@ -58,6 +58,9 @@ Uncomment and fill in once real repositories exist:
 |---|---|---|
 | [Project name](repo-url) | One-line description | Python, Pandas |
 -->
+### 👥 HR Analytics Dashboard | Power BI
+
+[View Project](https://github.com/borseharshal685-eng/PowerBI-HR-Analytics-Dashboard)
 
 ## 📊 GitHub Stats
 
