@@ -2,10 +2,10 @@
 
 # Hi, I'm Harshal 👋
 
-### Aspiring Data Analyst · Python · SQL · Power BI · Excel
+### Aspiring Data Analyst | Python · SQL · Power BI · Excel
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4F8CFF&center=true&vCenter=true&width=520&lines=BCA+Graduate+(2023%E2%80%932026);Turning+raw+data+into+clear+insights;Open+to+Fresher+Data+Analyst+roles" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4F8CFF&center=true&vCenter=true&width=560&lines=Turning+data+into+clear+insights;Python+%7C+SQL+%7C+Power+BI;Building+analytics+projects" alt="Typing intro" />
 </p>
 
 ![Profile views](https://komarev.com/ghpvc/?username=borseharshal685-eng&label=Profile+views&color=4f8cff&style=flat-square)
@@ -16,9 +16,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a BCA graduate (2023–2026) building a career in data analytics. I work with Python, SQL, Excel and Power BI to clean, analyse and visualise data so it can support decisions. I'm currently looking for **fresher Data Analyst / Data Analytics opportunities**.
-
----
+I'm a BCA graduate (2023–2026) building a career in data analytics. I use Python, SQL, Excel and Power BI to prepare, analyse and visualise data, with a focus on turning datasets into useful insights. I'm interested in fresher Data Analyst and Data Analytics opportunities.
 
 ## 🛠️ Technical Skills
 
@@ -33,16 +31,13 @@ I'm a BCA graduate (2023–2026) building a career in data analytics. I work wit
 
 </div>
 
-**Also:** Data Cleaning · Data Visualization
-
----
+**Analytics:** Data Cleaning · Exploratory Data Analysis · Data Visualization · Dashboard Development  
+**Tools:** Power Query · DAX · SQLite · Jupyter Notebook · Git · GitHub · VS Code
 
 ## 💼 Experience
 
-**Data Development Contractor** — Snorkel AI
+**Data Development Contractor — Snorkel AI**  
 *January 2026 – March 2026*
-
----
 
 ## 🎓 Education
 
@@ -50,66 +45,50 @@ I'm a BCA graduate (2023–2026) building a career in data analytics. I work wit
 
 ---
 
-<!--
-## 🚀 Featured Projects
-Uncomment and fill in once real repositories exist:
-
-| Project | Description | Tools |
-|---|---|---|
-| [Project name](repo-url) | One-line description | Python, Pandas |
--->
-
 ## 🚀 Featured Projects
 
-### 📊 1. HR Analytics Dashboard | Power BI
+### 1. Semiconductor & AI Chips Industry Dashboard | Power BI
 
-- Developed an interactive HR Analytics Dashboard using Power BI.
-- Analyzed employee data and HR metrics.
-- Created visual reports to support data-driven decisions.
+- Built an interactive dashboard exploring semiconductor companies, AI chip vendors, chip pricing, export controls and global fab capacity.
+- Worked with five CSV datasets and created KPI cards, comparisons and interactive filters.
+- **Tools:** Power BI · Power Query · DAX · CSV
 
-🔗 [View Project](https://github.com/borseharshal685-eng/PowerBI-HR-Analytics-Dashboard)
+[View Semiconductor Dashboard](https://github.com/borseharshal685-eng/Semiconductor-AI-Chips-Dashboard)
+
+### 2. HR Analytics Dashboard | Power BI
+
+- Analysed employee attrition, workforce demographics and HR metrics.
+- Built interactive visuals to explore attrition patterns across departments and job roles.
+
+[View HR Analytics Project](https://github.com/borseharshal685-eng/PowerBI-HR-Analytics-Dashboard)
+
+### 3. Superstore Sales Dashboard | Power BI
+
+- Analysed sales, profit, regional performance and product categories.
+- Created an interactive dashboard for business performance insights.
+
+[View Superstore Dashboard](https://github.com/borseharshal685-eng/PowerBI-Superstore-Sales-Dashboard)
+
+### 4. SQL Projects Using Python
+
+- Practised SQL querying, joins, filtering, grouping and aggregations using SQLite.
+- Used Python and Pandas for data loading, preparation and analysis.
+
+[View SQL & Python Projects](https://github.com/borseharshal685-eng/SQL-Projects-Using-Python)
 
 ---
 
-### 🛒 2. Superstore Sales Dashboard | Power BI
-
-- Analyzed Superstore sales and profit data using Power BI.
-- Created interactive dashboards to track business performance.
-- Visualized sales trends, regional performance, and product categories.
-
-🔗 [View Project](https://github.com/borseharshal685-eng/PowerBI-Superstore-Sales-Dashboard)
-
-
-
-## 🛠️ Skills & Technologies
-
-**Programming:** Python, SQL
-
-**Data Analysis:** Microsoft Excel, Pandas, NumPy
-
-**Data Visualization:** Power BI
-
-**Tools:** Git, GitHub, VS Code
-
-**Core Skills:** Data Cleaning, Data Visualization, Data Analysis, Dashboard Development
-
-
-## 📊 GitHub Stats
+## 📊 GitHub Activity
 
 <div align="center">
 
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=borseharshal685-eng&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
 <img height="170" src="https://streak-stats.demolab.com?user=borseharshal685-eng&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=borseharshal685-eng&theme=tokyonight&hide_border=true" alt="Contribution graph" width="95%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=borseharshal685-eng&theme=tokyo-night&hide_border=true" alt="GitHub contribution graph" width="95%" />
 
 </div>
 
-<div align="center">
-
-<img src="https://gitshine.com/graph?username=borseharshal685-eng&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Contribution Graph" width="95%" />
-
-</div>
 ---
 
 ## 📫 Connect
@@ -117,7 +96,5 @@ Uncomment and fill in once real repositories exist:
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-borseharshal685--eng-181717?style=for-the-badge&logo=github)](https://github.com/borseharshal685-eng)
-
-<!-- Add LinkedIn / email once you confirm the exact URLs -->
 
 </div>
