@@ -39,6 +39,17 @@ I'm a BCA graduate (2023–2026) building a career in data analytics. I use Pyth
 **Data Development Contractor — Snorkel AI**  
 *January 2026 – March 2026*
 
+**Data Analytics Intern - Bits and Bytes Services · Internship**
+
+
+*Worked on practical data analytics tasks involving data preparation, exploratory data analysis, reporting, and business intelligence.
+• Performed data cleaning, exploratory data analysis (EDA), and data transformation to prepare structured datasets for analysis.
+• Developed interactive Power BI dashboards to monitor business KPIs, trends, and performance metrics.
+• Used SQL and Microsoft Excel to query, analyze, and organize business data.
+• Created reports covering workforce analytics, sales performance, and profitability.
+• Applied analytical thinking to identify trends and generate insights supporting business performance reviews.
+Tools & Technologies: Power BI, SQL, Python, Microsoft Excel, DAX, Data Analytics.*
+
 ## 🎓 Education
 
 **Bachelor of Computer Applications (BCA)** — 2023–2026
